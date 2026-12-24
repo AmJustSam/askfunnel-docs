@@ -1,11 +1,11 @@
 ---
 title: "Delete leads"
 sidebarTitle: "Delete leads"
-description: "Permanently remove one lead or many at once, and what happens to their notes and emails."
+description: "Remove leads from one funnel, or remove a person for good, and what goes with them."
 icon: "trash"
 ---
 
-Permanently delete leads you do not need, such as spam, tests or leads you marked **Rejected**. Deleting works on one lead or on many at once. A large delete runs in the background, so you do not have to keep the page open.
+Delete leads you do not need, such as spam and tests. You can delete from one funnel, or remove a person from your whole workspace. A large delete runs in the background, so you do not have to keep the page open.
 
 **Before you start**, you need:
 
@@ -15,10 +15,11 @@ Permanently delete leads you do not need, such as spam, tests or leads you marke
 ## Important to note
 
 <Danger>
-  Deleting a lead cannot be undone, apart from the 15 seconds of **Undo** before a delete of two leads or more starts.
+  You cannot get deleted leads or people back. Your only chance is **Undo**, for 15 seconds after you confirm.
 
-  - The lead, its notes and its activity history are removed for good. The [activity log](/analytics/activity-log) keeps a line that a lead was deleted, without the lead's name.
-  - Email flows stop for that lead. Emails the lead was still waiting to receive are canceled. If the lead was in a flow, AskFunnel also stops sending that email address flow emails from this workspace.
+  - **On a funnel's Leads page**, you delete what the person sent to that funnel, with the notes written on it. A person who has more than that funnel (another funnel, a chat, a deal or a note) stays in **People**. A person who has nothing else is deleted too.
+  - **On the People page**, you delete the person with their forms, notes, chats, deals and next steps.
+  - Messages that are still waiting to be sent for a deleted lead are canceled.
   - Other tools keep their copy. A lead you already sent to HighLevel, Google Sheets or a webhook is not removed there.
   - Deleting does not give back your monthly lead allowance and does not unlock locked leads. See [What happens when you reach your monthly lead limit](/billing/monthly-lead-limit).
 </Danger>
@@ -38,34 +39,37 @@ Permanently delete leads you do not need, such as spam, tests or leads you marke
     <img src="/images/leads/delete-leads/bulk-delete.png" alt="The bar for selected leads, with the number selected on the left and the Delete button highlighted" width="1604" height="295" />
   </Step>
   <Step title="Confirm">
-    A window titled **Delete this lead?** (or **Delete N leads?**) says what goes with the leads: their notes and their WhatsApp chats. A chat is kept if another lead has the same phone number. From 100 leads, type the number of leads to confirm, for example **Type 640 to confirm**. Click **"Delete"** to confirm, or **"Cancel"** to keep them.
-
-    <img src="/images/leads/delete-leads/delete-dialog.png" alt="The Delete 3 leads confirmation window with Cancel and Delete buttons" width="1470" height="720" loading="lazy" />
+    A window titled **Delete the leads of 3 people?** (with your number) says what goes and what stays. From 100 people, type the number to confirm. Click **"Delete"** to confirm, or **"Cancel"** to keep them.
   </Step>
 </Steps>
 
+## Delete a person
+
+Open the person, click the three dots, then **"Delete person"**, and confirm. To delete several, open **People** in the sidebar, tick them and click **"Delete"**.
+
 ## What happens after you confirm
 
-One lead is deleted at once. For two leads or more, the delete is held for 15 seconds so you can change your mind:
+Every delete waits 15 seconds, also when it is only one:
 
-1. A card appears at the corner of the page: **5,000 leads will be deleted in 15 seconds.** Click **"Undo"** to cancel. Nothing is deleted, and the card says **Delete canceled.**
-2. After 15 seconds the card counts as it goes: **Deleting 1,240 of 5,000 leads. You can leave this page.** The leads leave the table as they are deleted. Click **"Stop"** to stop. Leads already deleted stay deleted, and the card says, for example, **Stopped. 1,240 leads deleted, 3,760 kept.**
-3. When it ends, the card says **5,000 leads deleted.** Close it with the X. If you left the page, the notification bell tells you when it ended, and the card is there when you come back. A teammate who opens the funnel sees who started it, for example **Maya is deleting 60 of 600 leads.**
+1. A card appears at the corner of the page, for example **The leads of 3 people will be deleted in 15 seconds.** On the People page it says **3 people will be deleted in 15 seconds.** Click **"Undo"** to cancel. The card says **Delete canceled.**
+2. After 15 seconds the delete starts. You can leave the page. Click **"Stop"** to stop it. What is already deleted stays deleted.
+3. When it ends, the card says what was deleted. Close it with the X.
+
+A deal that you delete on its own, without the person, is different: a Workspace Admin or Global Admin can restore it for 90 days under **Settings**, then **Recently deleted**.
+
+To get back a whole funnel you deleted, see [Get a deleted funnel back](/funnels/get-a-deleted-funnel-back).
 
 ## Troubleshooting
 
 <AccordionGroup>
-  <Accordion title="Some leads were not deleted">
-    If a few deletions fail, the card says, for example, **Deleted 4,980 of 5,000. 20 couldn't be deleted and are still in your list.** Click **"Try again"** on the card. If there is no button any more, select the leads again later, or email [support@askfunnel.com](mailto:support@askfunnel.com) if it keeps happening.
+  <Accordion title="Some were not deleted">
+    The card says, for example, **Deleted 280 of 312. 32 couldn't be deleted and are still in your list.** Click **"Try again"** on the card. If there is no button, select them again later, or email [support@askfunnel.com](mailto:support@askfunnel.com) if it keeps happening.
   </Accordion>
-  <Accordion title="A message says the funnel is already deleting or importing leads">
-    A funnel does one big job at a time. **This funnel is already deleting leads. Wait for it to finish.** and **This funnel is importing leads. Delete them when it finishes.** both mean you can start again once the card at the corner shows it has ended. If your organization has several jobs running, you may see **Too many jobs are running for your organization. Wait for one to finish.**
+  <Accordion title="A message says your people are already being changed">
+    Only one large change runs at a time. Wait for it to finish, then delete again.
   </Accordion>
-  <Accordion title="A message says more leads match now">
-    New leads arrived after you chose **Select all**, so more leads match than you confirmed. **More leads match now. Select them again.** Choose the leads again and check the new number before you confirm.
-  </Accordion>
-  <Accordion title="I deleted a lead by mistake">
-    Deleted leads cannot be recovered, except that you can click **"Undo"** during the 15 seconds before a delete of two leads or more starts. If you have an earlier export, you can bring back contact details with **"Import leads"** in the **View options** menu. See [Import leads from a spreadsheet](/leads/import-leads). Notes and history do not come back.
+  <Accordion title="I deleted a lead or a person by mistake">
+    They cannot be recovered after the 15 seconds of **Undo**. If you have an earlier export, you can bring back contact details with **"Import leads"** in the **View options** menu. See [Import leads from a spreadsheet](/leads/import-leads). Notes and history do not come back.
   </Accordion>
 </AccordionGroup>
 

@@ -93,6 +93,7 @@
         "icon": "globe",
         "pages": [
           "funnels/publish-and-restore",
+          "funnels/get-a-deleted-funnel-back",
           "funnels/test-your-funnel",
           "funnels/share-your-funnel",
           "funnel-settings/funnel-settings-overview",
